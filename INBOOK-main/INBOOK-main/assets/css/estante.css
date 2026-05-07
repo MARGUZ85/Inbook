@@ -1,0 +1,73 @@
+.estante-header { 
+    background: linear-gradient(135deg, var(--itsur-blue-dark), var(--itsur-blue)); 
+    color: white; 
+    padding: 50px 5%; 
+    border-radius: 0 0 30px 30px; 
+    margin-bottom: 40px;
+    box-shadow: var(--shadow-soft);
+}
+
+.btn-remove-fav {
+    background: #fff0f0;
+    color: #dc3545;
+    border: 1px solid #f8d7da;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.btn-remove-fav:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.empty-state { 
+    text-align: center; 
+    padding: 80px 20px; 
+    background: #fcfcfc;
+    border-radius: 20px;
+    border: 2px dashed #eee;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+}
+/* Seleccionamos el botón de volver y forzamos que ignore el estado "visitado" */
+.btn-logout, 
+.btn-logout:visited {
+    color: var(--white) !important; 
+    text-decoration: none;
+}
+
+/* Si tienes un enlace de "Regresar" general en el top-bar */
+.top-bar a, 
+.top-bar a:visited {
+    color: var(--white) !important; 
+    font-weight: 400;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Para que el icono NO se quede morado tampoco */
+.top-bar a i, 
+.top-bar a:visited i {
+    color: inherit !important; 
+}
+
+/* Efecto hover opcional para que se sienta vivo al pasar el mouse */
+.top-bar a:hover {
+    filter: brightness(1.2); /* Lo hace un poquito más brillante */
+    color: var(--itsur-yellow) !important;
+}

@@ -1,0 +1,118 @@
+/* =============================================================
+   GESTIÓN DE CONTENIDO (EDITAR/AGREGAR LIBROS Y VIDEOS)
+   ============================================================= */
+
+/* Contenedor de Formulario Administrativo */
+.admin-card {
+    background: var(--white);
+    padding: 35px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-medium);
+    max-width: 700px;
+    width: 95%;
+    margin: 20px auto;
+    border-left: 8px solid var(--itsur-blue-dark); /* Marca de sección admin */
+}
+
+.admin-card h2 {
+    color: var(--itsur-blue-dark);
+    margin-top: 0;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-card h2 i {
+    color: var(--itsur-yellow-dark);
+}
+
+.admin-card p {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+/* Manejo de Filas y Columnas */
+.row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .row { flex-direction: column; gap: 0; }
+}
+
+/* Sección de Vista Previa de Multimedia (Portada/Miniatura) */
+.preview-box {
+    background: var(--itsur-blue-light);
+    padding: 20px;
+    border-radius: var(--border-radius-sm);
+    border: 2px dashed #cbd5e0;
+    margin: 20px 0;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.preview-box:hover {
+    border-color: var(--itsur-blue);
+    background: #e2e8f0;
+}
+
+.preview-box img {
+    width: 100px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-top: 10px;
+    box-shadow: var(--shadow-sm);
+    border: 3px solid var(--white);
+}
+
+.preview-box small {
+    display: block;
+    margin-top: 10px;
+    color: var(--itsur-blue);
+    font-weight: 600;
+}
+
+/* Grupo de Botones de Acción */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-save {
+    flex: 2;
+    background-color: var(--itsur-green);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: var(--border-radius-sm);
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-save:hover {
+    background-color: var(--itsur-green-dark);
+    box-shadow: 0 4px 12px rgba(46, 204, 113, 0.3);
+}
+
+.btn-cancel {
+    flex: 1;
+    background-color: #edf2f7;
+    color: var(--text-muted);
+    text-align: center;
+    padding: 12px;
+    border-radius: var(--border-radius-sm);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-cancel:hover {
+    background-color: #e2e8f0;
+    color: var(--itsur-blue-dark);
+}
